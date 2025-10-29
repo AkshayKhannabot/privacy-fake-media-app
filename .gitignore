@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+
+# --- Environment Files ---
+.env
+*.env
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- Node / Frontend ---
+node_modules/
+build/
+dist/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
